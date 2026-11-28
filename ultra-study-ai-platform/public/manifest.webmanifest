@@ -1,0 +1,13 @@
+{
+  "name": "Ultra Study AI",
+  "short_name": "UltraStudy",
+  "description": "Học thông minh – Thi dễ dàng – Vươn tới ước mơ",
+  "start_url": "/dashboard",
+  "display": "standalone",
+  "background_color": "#050818",
+  "theme_color": "#050818",
+  "lang": "vi",
+  "icons": [
+    { "src": "/images/mascot.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
